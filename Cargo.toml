@@ -24,7 +24,7 @@ pedantic = { level = "deny", priority = 1 }
 nursery = { level = "deny", priority = 1 }
 
 [dependencies]
-actix-files = "0.6.6"
+actix-files = "0.6.10"
 actix-web = "4.9.0"
 config = { version = "0.14.1", features = ["yaml"] }
 dotenv = "0.15.0"
